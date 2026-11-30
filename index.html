@@ -244,8 +244,8 @@ footer .mark { height: 18px; opacity: .55; margin-bottom: 8px; }
         <h1 lang="en">Install ZIMA, then shape sounds with it</h1>
         <p class="lead" lang="fr">Ce guide va du téléchargement à la désinstallation, en passant par chaque réglage du synthé. Il fonctionne sans connexion.</p>
         <p class="lead" lang="en">This guide goes from download to uninstall, through every control of the synth. It works offline.</p>
-        <p class="ver" lang="fr">Pour <b>ZIMA v20.5</b>, Windows 10 et 11, format VST3.</p>
-        <p class="ver" lang="en">For <b>ZIMA v20.5</b>, Windows 10 and 11, VST3 format.</p>
+        <p class="ver" lang="fr">Pour <b>ZIMA v21.0</b>, Windows 10 et 11, format VST3.</p>
+        <p class="ver" lang="en">For <b>ZIMA v21.0</b>, Windows 10 and 11, VST3 format.</p>
       </div>
       <div class="stage" aria-hidden="true">
         <div class="halo"></div>
@@ -273,6 +273,7 @@ footer .mark { height: 18px; opacity: .55; margin-bottom: 8px; }
       <li><a href="#ambiance"><span lang="fr">Ambiance</span><span lang="en">Ambience</span></a></li>
       <li><a href="#filtre"><span lang="fr">Filtre et enveloppe</span><span lang="en">Filter and envelope</span></a></li>
       <li><a href="#effets"><span lang="fr">Effets</span><span lang="en">Effects</span></a></li>
+      <li><a href="#v21"><span lang="fr">Nouveautés de la v21</span><span lang="en">New in v21</span></a></li>
       <li><a href="#maj"><span lang="fr">Mettre à jour, désinstaller</span><span lang="en">Update, uninstall</span></a></li>
       <li><a href="#depannage"><span lang="fr">Dépannage</span><span lang="en">Troubleshooting</span></a></li>
       <li><a href="#limites"><span lang="fr">Limites connues</span><span lang="en">Known limits</span></a></li>
@@ -314,7 +315,7 @@ footer .mark { height: 18px; opacity: .55; margin-bottom: 8px; }
           <li><b>Mettre ZIMA en favori</b><p>ZIMA apparaît parmi les générateurs VST3. Cochez son étoile pour l'avoir dans la liste rapide.</p></li>
           <li><b>L'ajouter au projet</b><p>Dans le Channel Rack, cliquez sur <span class="ctl">+</span> et choisissez <strong>ZIMA</strong>.</p></li>
           <li><b>Activer</b><p>À la première ouverture, ZIMA demande votre clé de licence : tapez-la et cliquez sur <span class="ctl">activate</span>. Il faut être connecté à Internet. Tant que ZIMA n'est pas activé, il ne fait aucun son. Pas de clé ? Cliquez sur <span class="ctl">Ask for access</span>, entrez votre nom et envoyez : dès que l'équipe ZIMA accepte la demande, ZIMA se débloque tout seul.</p></li>
-          <li><b>Vérifier et jouer</b><p>La fenêtre de ZIMA s'ouvre avec <strong>v20.5</strong> sous le logo. Jouez une note.</p></li>
+          <li><b>Vérifier et jouer</b><p>La fenêtre de ZIMA s'ouvre avec <strong>v21.0</strong> sous le logo. Jouez une note.</p></li>
         </ol>
         <div class="bubble"><b>La licence</b><p>Votre clé est à votre nom et marche sur 2 ordinateurs. ZIMA vérifie la licence en ligne à chaque ouverture et continue de marcher 7 jours sans Internet. Il envoie au serveur la clé, un identifiant anonyme de l'ordinateur, sa version, le système et le logiciel hôte. Pour changer d'ordinateur, demandez qu'on libère l'ancien.</p></div>
         <p>Les noms des menus peuvent varier un peu selon votre version de FL Studio. Si ZIMA n'apparaît pas, vérifiez qu'il se trouve dans <code>C:\Program Files\Common Files\VST3</code> et relancez la recherche.</p>
@@ -325,7 +326,7 @@ footer .mark { height: 18px; opacity: .55; margin-bottom: 8px; }
           <li><b>Make ZIMA a favourite</b><p>ZIMA appears among the VST3 generators. Tick its star to add it to the quick list.</p></li>
           <li><b>Add it to your project</b><p>In the Channel Rack, click <span class="ctl">+</span> and pick <strong>ZIMA</strong>.</p></li>
           <li><b>Activate</b><p>The first time it opens, ZIMA asks for your licence key: type it and click <span class="ctl">activate</span>. You need to be online. Until ZIMA is activated, it makes no sound. No key? Click <span class="ctl">Ask for access</span>, enter your name and send: as soon as the ZIMA team accepts the request, ZIMA unlocks on its own.</p></li>
-          <li><b>Check and play</b><p>The ZIMA window opens with <strong>v20.5</strong> under the logo. Play a note.</p></li>
+          <li><b>Check and play</b><p>The ZIMA window opens with <strong>v21.0</strong> under the logo. Play a note.</p></li>
         </ol>
         <div class="bubble"><b>The licence</b><p>Your key is in your name and works on 2 computers. ZIMA checks the licence online each time it opens and keeps working for 7 days offline. It sends the server the key, an anonymous computer ID, its version, the system and the host. To move to another computer, ask for the old one to be released.</p></div>
         <p>Menu names may differ slightly between FL Studio versions. If ZIMA doesn't show up, check that it is in <code>C:\Program Files\Common Files\VST3</code> and scan again.</p>
@@ -658,6 +659,26 @@ footer .mark { height: 18px; opacity: .55; margin-bottom: 8px; }
         <div><dt>character</dt><dd>Saturation and grit.</dd></div>
         <div><dt>effects</dt><dd>Master switch: turns every effect in the bay off or on at once.</dd></div>
         <div><dt>master</dt><dd>ZIMA's master volume (the whole sound). Click in the bar at the height you want, drag, or turn the mouse wheel. Double-clicking doesn't reset it, so nothing mutes the sound by accident.</dd></div>
+      </dl>
+    </section>
+
+    <section class="chap" id="v21">
+      <h2 lang="fr">Nouveautés de la v21</h2><h2 lang="en">New in v21</h2>
+      <dl class="controls" lang="fr">
+        <div><dt>presets trap</dt><dd>Catégorie <em>trap</em>, en tête de la liste des presets : 808 (boom, dirty, punch, glide long, sub), basses, claviers, cloches, plucks, nappes, leads. Les 808 sont en mode « 808 slide » : faites chevaucher deux notes pour qu'elles glissent.</dd></div>
+        <div><dt>piano, rhodes, acoustic</dt><dd>Instruments joués à partir d'enregistrements de vrais instruments : piano à queue, Rhodes, violon, cordes, pizzicato, harpe, cordes pincées, flûte, glockenspiel, xylophone, marimba, vibraphone, kalimba, cloches. Plusieurs enregistrements par instrument : ZIMA choisit selon la note et la force de frappe. Au choix du preset, « loading » s'affiche quelques secondes. Crédits sous ces catégories, dans la liste des presets.</dd></div>
+        <div><dt>one-shots A à D</dt><dd>Jusqu'à quatre emplacements (boutons <span class="ctl">+</span> et <span class="ctl">−</span>). Déposer un son ou cliquer dessus ouvre sa fenêtre : enveloppe à poignées, stretch ou stretch pro, <span class="ctl">rev</span> pour le jouer à l'envers.</dd></div>
+        <div><dt>effets</dt><dd>Halftime, multiband (compresseur à 3 bandes) et EQ dans la barre d'effets. Les petites pastilles « ••• » ouvrent les réglages.</dd></div>
+        <div><dt>glide</dt><dd>Clic droit sur glide : mode « 808 slide » (seules les notes qui se chevauchent glissent) et plage du pitch bend.</dd></div>
+        <div><dt>glisser vers FL Studio</dt><dd>Glissez un preset de la liste sur le Channel Rack : ZIMA en fait un fichier WAV (aussi rangé dans Documents\ZIMA\Exports). Bouton <span class="ctl">reverse</span> du sound core : le son joué à l'envers.</dd></div>
+      </dl>
+      <dl class="controls" lang="en">
+        <div><dt>trap presets</dt><dd><em>trap</em> category, first in the preset list: 808s (boom, dirty, punch, glide long, sub), basses, keys, bells, plucks, pads, leads. The 808s use "808 slide" mode: overlap two notes to make them glide.</dd></div>
+        <div><dt>piano, rhodes, acoustic</dt><dd>Instruments played from recordings of real instruments: grand piano, Rhodes, violin, strings, pizzicato, harp, plucked strings, flute, glockenspiel, xylophone, marimba, vibraphone, kalimba, bells. Several recordings per instrument: ZIMA picks one by note and velocity. When you pick the preset, "loading" shows for a few seconds. Credits are shown under these categories in the preset list.</dd></div>
+        <div><dt>one-shots A to D</dt><dd>Up to four slots (<span class="ctl">+</span> and <span class="ctl">−</span> buttons). Dropping a sound or clicking it opens its window: envelope with handles, stretch or stretch pro, <span class="ctl">rev</span> to play it backwards.</dd></div>
+        <div><dt>effects</dt><dd>Halftime, multiband (3-band compressor) and EQ in the effects bay. The small "•••" dots open their settings.</dd></div>
+        <div><dt>glide</dt><dd>Right-click glide: "808 slide" mode (only overlapping notes glide) and pitch bend range.</dd></div>
+        <div><dt>drag to FL Studio</dt><dd>Drag a preset from the list onto the Channel Rack: ZIMA turns it into a WAV file (also stored in Documents\ZIMA\Exports). The sound core's <span class="ctl">reverse</span> button plays the sound backwards.</dd></div>
       </dl>
     </section>
 
